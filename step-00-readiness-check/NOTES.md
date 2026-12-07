@@ -29,7 +29,3 @@
 - What I will learn next on my own:
     {I wil prbably search about the threads in claude}
 
-
-- **What I learned:** TODO
-- **What was hard and how I got past it:** TODO
-- **What I will learn next on my own:** TODO

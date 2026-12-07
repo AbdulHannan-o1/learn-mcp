@@ -22,8 +22,13 @@
 | 7. Working with Claude in a Claude project | Yes | Set up the Claude project (folder, fork, never-commit rule), approved plans and permissions, used the `build-mcp-server` skill |
 
 ## Reflection
+- What I learned:  
+    {i ahve earned that hw to handle a repo fork it and update it, then all the concept are reviced that wht is http,api,json}
+- What was hard and how I got past it:
+    {nothign is hard all the things are known at the start of this }
+- What I will learn next on my own:
+    {I wil prbably search about the threads in claude}
 
-<!-- Write these three lines in your own words. -->
 
 - **What I learned:** TODO
 - **What was hard and how I got past it:** TODO

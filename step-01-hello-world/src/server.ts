@@ -1,4 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/server";
+import { registerGetTime } from "./tools/get-time";
+import { registerGreet } from "./tools/greet";
 
 /**
  * The factory: createMcpHandler calls this once for every request, so each
@@ -11,7 +13,8 @@ export function createServer(): McpServer {
     version: "0.1.0",
   });
 
-  // Tools are registered here (greet and get_time come in the next prompt).
+  registerGreet(server);
+  registerGetTime(server);
 
   return server;
 }

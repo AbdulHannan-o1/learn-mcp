@@ -1,9 +1,12 @@
+import { env } from "cloudflare:workers";
 import { createMcpHandler } from "agents/mcp/server";
 import { createServer } from "./server";
 
 // Created once, when the Worker starts. The handler itself holds no request
-// data: it calls createServer() afresh for every request to /mcp.
-const handler = createMcpHandler(createServer, { route: "/mcp" });
+// data: it calls createServer() afresh for every request to /mcp. The env
+// import gives the Worker's bindings (here the NOTES namespace), which are the
+// same for every request, so reading them at module level is safe.
+const handler = createMcpHandler(() => createServer(env.NOTES), { route: "/mcp" });
 
 // The default export must be an object with fetch. Exporting the handler
 // function directly would make Wrangler treat it as a WorkerEntrypoint class.

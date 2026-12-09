@@ -1,10 +1,21 @@
 {
-  // Deployed as learn-mcp-step-02.<your-subdomain>.workers.dev, beside later steps.
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "learn-mcp-step-02",
-  "main": "src/index.ts",
-  // Today's date in UTC when this step was created. No nodejs_compat flag:
-  // Node.js compatibility is on by default for dates from 2026-08-04.
-  "compatibility_date": "2026-12-09",
-  "observability": { "enabled": true }
+	// Deployed as learn-mcp-step-02.<your-subdomain>.workers.dev, beside later steps.
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "learn-mcp-step-02",
+	"main": "src/index.ts",
+	// Today's date in UTC when this step was created. No nodejs_compat flag:
+	// Node.js compatibility is on by default for dates from 2026-08-04.
+	"compatibility_date": "2026-12-09",
+	"observability": {
+		"enabled": true
+	},
+	// The notes. Created with:
+	//   npx wrangler kv namespace create learn-mcp-step-02-notes --binding NOTES --update-config
+	// This step's own namespace, never shared with another step.
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			"id": "cf3d86dca12340a492f3a940dc086304"
+		}
+	]
 }

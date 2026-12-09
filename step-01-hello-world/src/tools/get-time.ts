@@ -68,7 +68,7 @@ export function registerGetTime(server: McpServer): void {
 
       const result = { timezone, iso: now.toISOString(), local };
       return {
-        content: [{ type: "text", text: `It is ${local} (${timezone}).` }],
+        content: [{ type: "text", text: `The time in ${timezone} is ${local}.` }],
         structuredContent: result,
       };
     },
